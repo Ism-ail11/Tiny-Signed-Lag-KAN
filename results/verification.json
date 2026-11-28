@@ -1,0 +1,18 @@
+[
+  {
+    "dataset": "lsa64",
+    "test_clips": 628,
+    "top1": 0.9777070063694268,
+    "top5": 1.0,
+    "serialized_bytes": 392315,
+    "matches_logged_test": true
+  },
+  {
+    "dataset": "libras_ufop",
+    "test_clips": 600,
+    "top1": 0.9183333333333333,
+    "top5": 0.9983333333333333,
+    "serialized_bytes": 334640,
+    "matches_logged_test": true
+  }
+]

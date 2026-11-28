@@ -1,0 +1,41 @@
+{
+  "lsa64": {
+    "tiny_int8": 1.0,
+    "baseline_temporal_cnn": 0.9984076433121019,
+    "baseline_bidirectional_gru": 0.9984076433121019,
+    "baseline_pose_transformer": 0.9952229299363057,
+    "dense": 0.9984076433121019,
+    "tiny_logits": 0.9968152866242038,
+    "tiny_xai": 0.9968152866242038,
+    "tiny_refined": 0.9904458598726115,
+    "tiny_control": 0.9968152866242038,
+    "tiny_kd_control": 0.9968152866242038,
+    "tiny_supervised": 0.9984076433121019,
+    "pose_only": 0.9920382165605095,
+    "lag_only": 0.910828025477707,
+    "unsigned": 0.9936305732484076,
+    "clock_time": 0.9984076433121019,
+    "lag_mlp": 0.9952229299363057,
+    "unconstrained_splines": 0.9968152866242038,
+    "unpruned_tiny": 0.9920382165605095,
+    "energy_pruning": 0.9984076433121019,
+    "baseline_hand_stgcn": 0.9984076433121019,
+    "baseline_inceptiontime": 0.9936305732484076,
+    "baseline_temporal_mixer": 0.9968152866242038,
+    "baseline_rbf_svm": 0.9984076433121019
+  },
+  "libras_ufop": {
+    "tiny_int8": 0.9783333333333334,
+    "baseline_temporal_cnn": 0.96,
+    "baseline_bidirectional_gru": 0.9633333333333334,
+    "baseline_pose_transformer": 0.9833333333333333,
+    "dense": 0.9733333333333334,
+    "tiny_logits": 0.94,
+    "tiny_xai": 0.9633333333333334,
+    "tiny_refined": 0.9433333333333334,
+    "baseline_hand_stgcn": 0.9666666666666667,
+    "baseline_inceptiontime": 0.9733333333333334,
+    "baseline_temporal_mixer": 0.97,
+    "baseline_rbf_svm": 0.8683333333333333
+  }
+}

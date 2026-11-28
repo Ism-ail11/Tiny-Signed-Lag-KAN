@@ -1,0 +1,128 @@
+[
+  {
+    "dataset": "lsa64",
+    "method": "temporal_cnn",
+    "test_clips": 628,
+    "top1": 0.9681528662420382,
+    "top5": 0.9984076433121019,
+    "macro_f1": 0.9663373188437547,
+    "matches_logged_test": true
+  },
+  {
+    "dataset": "lsa64",
+    "method": "bidirectional_gru",
+    "test_clips": 628,
+    "top1": 0.9585987261146497,
+    "top5": 0.9984076433121019,
+    "macro_f1": 0.9572225677983623,
+    "matches_logged_test": true
+  },
+  {
+    "dataset": "lsa64",
+    "method": "pose_transformer",
+    "test_clips": 628,
+    "top1": 0.9554140127388535,
+    "top5": 0.9888535031847133,
+    "macro_f1": 0.9521493034189267,
+    "matches_logged_test": true
+  },
+  {
+    "dataset": "lsa64",
+    "method": "hand_stgcn",
+    "test_clips": 628,
+    "top1": 0.9697452229299363,
+    "top5": 0.9952229299363057,
+    "macro_f1": 0.9684711601446799,
+    "matches_logged_test": true
+  },
+  {
+    "dataset": "lsa64",
+    "method": "inceptiontime",
+    "test_clips": 628,
+    "top1": 0.9601910828025477,
+    "top5": 1.0,
+    "macro_f1": 0.9582852777438606,
+    "matches_logged_test": true
+  },
+  {
+    "dataset": "lsa64",
+    "method": "temporal_mixer",
+    "test_clips": 628,
+    "top1": 0.9617834394904459,
+    "top5": 0.9984076433121019,
+    "macro_f1": 0.9592321687063367,
+    "matches_logged_test": true
+  },
+  {
+    "dataset": "lsa64",
+    "method": "rbf_svm",
+    "test_clips": 628,
+    "top1": 0.9554140127388535,
+    "top5": 0.9920382165605095,
+    "macro_f1": 0.9544120892974415,
+    "matches_logged_test": true
+  },
+  {
+    "dataset": "libras_ufop",
+    "method": "temporal_cnn",
+    "test_clips": 600,
+    "top1": 0.8883333333333333,
+    "top5": 0.99,
+    "macro_f1": 0.8578330488052476,
+    "matches_logged_test": true
+  },
+  {
+    "dataset": "libras_ufop",
+    "method": "bidirectional_gru",
+    "test_clips": 600,
+    "top1": 0.8816666666666667,
+    "top5": 0.975,
+    "macro_f1": 0.8636463951326306,
+    "matches_logged_test": true
+  },
+  {
+    "dataset": "libras_ufop",
+    "method": "pose_transformer",
+    "test_clips": 600,
+    "top1": 0.9083333333333333,
+    "top5": 0.9966666666666667,
+    "macro_f1": 0.9003666919956782,
+    "matches_logged_test": true
+  },
+  {
+    "dataset": "libras_ufop",
+    "method": "hand_stgcn",
+    "test_clips": 600,
+    "top1": 0.8716666666666667,
+    "top5": 0.9816666666666667,
+    "macro_f1": 0.8509229917914841,
+    "matches_logged_test": true
+  },
+  {
+    "dataset": "libras_ufop",
+    "method": "inceptiontime",
+    "test_clips": 600,
+    "top1": 0.8883333333333333,
+    "top5": 0.9866666666666667,
+    "macro_f1": 0.8711842496024644,
+    "matches_logged_test": true
+  },
+  {
+    "dataset": "libras_ufop",
+    "method": "temporal_mixer",
+    "test_clips": 600,
+    "top1": 0.9,
+    "top5": 0.995,
+    "macro_f1": 0.8855437312635612,
+    "matches_logged_test": true
+  },
+  {
+    "dataset": "libras_ufop",
+    "method": "rbf_svm",
+    "test_clips": 600,
+    "top1": 0.7666666666666667,
+    "top5": 0.9833333333333333,
+    "macro_f1": 0.7256073430993959,
+    "matches_logged_test": true
+  }
+]

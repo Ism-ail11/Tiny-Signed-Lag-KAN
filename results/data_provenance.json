@@ -1,0 +1,31 @@
+{
+  "lsa64": {
+    "source": "https://facundoq.github.io/datasets/lsa64/",
+    "landmark_release": "https://www.kaggle.com/datasets/marcmarais/lsa64handskeletaldata",
+    "files": {
+      "lsa64-kaggle.zip": {
+        "bytes": 253939940,
+        "sha256": "55fa9017caec57fe87389a9abb4549fb7f18804d549fa8e1c8aed6ca08d319af"
+      }
+    }
+  },
+  "libras_ufop": {
+    "source": "https://doi.org/10.1016/j.eswa.2020.114179",
+    "landmark_release": "https://huggingface.co/datasets/danielelvs/ufop_mediapipe",
+    "parquet_revision": "f845bf2caed05f2c0874cc72dd8f86bb3c6ff486",
+    "files": {
+      "0000.parquet": {
+        "bytes": 486449391,
+        "sha256": "4f79838788f32a922cb19bf92c4213cc04706bcc992837569ee50188d8777bc4"
+      },
+      "0001.parquet": {
+        "bytes": 486115188,
+        "sha256": "b758dfa48f3e5cbc0a05bf4962802ca62b61a3c796783aa979de8c39d1bd9c40"
+      },
+      "0002.parquet": {
+        "bytes": 433992112,
+        "sha256": "696678630380a430e5512674dd96a372e734b59b343c63326cc6e331b9387bd2"
+      }
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "dataset": "libras_ufop",
+  "selection_rule": "Highest validation top-1, then lowest validation NLL, then smallest artifact.",
+  "selected_run": "runs/libras_ufop/seed-17/tiny_view_mix_incumbent_adapted_graph_attention_int8",
+  "seed": 17,
+  "validation_trials": [
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_int8",
+      "seed": 17,
+      "top1": 0.9622641509433962,
+      "nll": 0.10533420741558075
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_attention_refined_int8",
+      "seed": 17,
+      "top1": 0.9639794168096055,
+      "nll": 0.16018129885196686
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_cnn_initialized_int8",
+      "seed": 17,
+      "top1": 0.9588336192109777,
+      "nll": 0.17210416495800018
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_cnn_initialized_qat_int8",
+      "seed": 17,
+      "top1": 0.9656946826758147,
+      "nll": 0.176087886095047
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_distill_refined_int8",
+      "seed": 17,
+      "top1": 0.9622641509433962,
+      "nll": 0.14780762791633606
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_kinematic_int8",
+      "seed": 17,
+      "top1": 0.9468267581475128,
+      "nll": 0.18452322483062744
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_paired_graph_int8",
+      "seed": 17,
+      "top1": 0.9468267581475128,
+      "nll": 0.14249524474143982
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_paired_temporal_int8",
+      "seed": 17,
+      "top1": 0.9622641509433962,
+      "nll": 0.16478240489959717
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_paired_transformer_int8",
+      "seed": 17,
+      "top1": 0.9331046312178388,
+      "nll": 0.22011114656925201
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_pose_attention_1of2_int8",
+      "seed": 17,
+      "top1": 0.9639794168096055,
+      "nll": 0.16410984098911285
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_pose_attention_1of3_int8",
+      "seed": 17,
+      "top1": 0.9639794168096055,
+      "nll": 0.16711191833019257
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_pose_gru_1of2_int8",
+      "seed": 17,
+      "top1": 0.9588336192109777,
+      "nll": 0.18229711055755615
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_pose_gru_1of3_int8",
+      "seed": 17,
+      "top1": 0.9571183533447685,
+      "nll": 0.17225486040115356
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_pose_transformer_1of2_int8",
+      "seed": 17,
+      "top1": 0.9554030874785592,
+      "nll": 0.1586204171180725
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_pose_transformer_1of3_int8",
+      "seed": 17,
+      "top1": 0.9639794168096055,
+      "nll": 0.15377943217754364
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_pose_viewpoint_1of2_int8",
+      "seed": 17,
+      "top1": 0.9691252144082333,
+      "nll": 0.1166682317852974
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_pose_viewpoint_1of3_int8",
+      "seed": 17,
+      "top1": 0.9725557461406518,
+      "nll": 0.12808389961719513
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_transformer_initialized_int8",
+      "seed": 17,
+      "top1": 0.9313893653516295,
+      "nll": 0.20448365807533264
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_transformer_initialized_qat_int8",
+      "seed": 17,
+      "top1": 0.9228130360205832,
+      "nll": 0.22224347293376923
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_view_mix_cnn_adapted_graph_recurrent_int8",
+      "seed": 17,
+      "top1": 0.9759862778730704,
+      "nll": 0.09020695090293884
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_view_mix_cnn_graph_transformer_int8",
+      "seed": 17,
+      "top1": 0.9725557461406518,
+      "nll": 0.08576897531747818
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_view_mix_incumbent_adapted_graph_attention_int8",
+      "seed": 17,
+      "top1": 0.9759862778730704,
+      "nll": 0.08544155955314636
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_view_mix_incumbent_adapted_graph_recurrent_int8",
+      "seed": 17,
+      "top1": 0.9759862778730704,
+      "nll": 0.08686205744743347
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_view_mix_incumbent_recurrent_graph_int8",
+      "seed": 17,
+      "top1": 0.9742710120068611,
+      "nll": 0.08416948467493057
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_view_mix_paired_cnn_adapted_graph_recurrent_int8",
+      "seed": 17,
+      "top1": 0.9759862778730704,
+      "nll": 0.08949021995067596
+    },
+    {
+      "run": "runs/libras_ufop/seed-17/tiny_viewpoint_refined_int8",
+      "seed": 17,
+      "top1": 0.9605488850771869,
+      "nll": 0.11650692671537399
+    }
+  ]
+}

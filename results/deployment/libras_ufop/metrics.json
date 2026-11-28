@@ -1,0 +1,137 @@
+{
+  "dataset": "libras_ufop",
+  "seed": 17,
+  "model": {
+    "classes": 56,
+    "pose_dims": 233,
+    "lag_bins": 47,
+    "pairs": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      21,
+      22,
+      23,
+      40,
+      42,
+      43,
+      48,
+      49,
+      51,
+      52,
+      53,
+      56,
+      57,
+      58,
+      63
+    ],
+    "hidden": 48,
+    "basis": 8,
+    "first_rank": 8,
+    "second_rank": 6,
+    "output_rank": 56,
+    "pose_width": 64,
+    "pose_rank": 64,
+    "dropout": 0.21,
+    "mode": "tiny",
+    "symmetry": true,
+    "rich_pose": true,
+    "unsigned": false,
+    "pose_stride": 1,
+    "pose_kind": "temporal",
+    "pose_views": 2,
+    "pose_aux_kind": "hand_stgcn",
+    "pose_aux_width": 64,
+    "pose_aux_rank": 64,
+    "pose_aux_rich": true,
+    "pose_aux_stride": 2,
+    "pose_extra_branches": [
+      {
+        "kind": "transformer",
+        "width": 64,
+        "rank": 64,
+        "rich": true,
+        "stride": 1
+      }
+    ],
+    "pose_view_weights": [
+      [
+        0.35936192929775285,
+        0.3353336728050651
+      ],
+      [
+        0.5991830435327565,
+        0.5546819411890035
+      ],
+      [
+        0.04005887705686817,
+        0.07249593207319836
+      ]
+    ]
+  },
+  "training": {
+    "epochs": 36,
+    "batch": 96,
+    "lr": 0.003,
+    "weight_decay": 0.012,
+    "patience": 12,
+    "alpha": 0.0,
+    "attribution": 0.0,
+    "temperature": 2.0,
+    "label_smoothing": 0.06,
+    "noise": 0.024,
+    "aux_lag": 0.12,
+    "clock": false,
+    "arc_pose": false,
+    "qat": false,
+    "blend": 0.0,
+    "kinematic_augment": false,
+    "sample_pose_view": false,
+    "ema_decay": 0.0,
+    "logit_adjustment": 0.0,
+    "pretrained_lr_scale": 1.0,
+    "viewpoint_noise": 0.0,
+    "validation_only": false,
+    "view_consistency": 0.0
+  },
+  "validation": {
+    "top1": 0.9759862778730704,
+    "top5": 1.0,
+    "macro_f1": 0.9752493381722704,
+    "ece": 0.010808341090102517,
+    "nll": 0.08544155955314636,
+    "n": 583
+  },
+  "test": {
+    "top1": 0.9183333333333333,
+    "top5": 0.9983333333333333,
+    "macro_f1": 0.901852474312059,
+    "ece": 0.04943418165047956,
+    "nll": 0.36735594272613525,
+    "n": 600,
+    "paired_accuracy": 0.9766666666666667,
+    "top1_ci95": [
+      0.8966666666666666,
+      0.9383333333333334
+    ]
+  },
+  "best_epoch": null,
+  "parameters": 302688,
+  "checkpoint_bytes": 334640,
+  "training_seconds": 0.0,
+  "history": []
+}

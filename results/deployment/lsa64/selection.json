@@ -1,0 +1,188 @@
+{
+  "dataset": "lsa64",
+  "selection_rule": "Highest validation top-1, then lowest validation NLL, then smallest artifact.",
+  "selected_run": "runs/lsa64/seed-17/tiny_joint_graph_int8",
+  "seed": 17,
+  "validation_trials": [
+    {
+      "run": "runs/lsa64/seed-17/tiny_int8",
+      "seed": 17,
+      "top1": 0.9716981132075472,
+      "nll": 0.09935914725065231
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_attention_refined_int8",
+      "seed": 17,
+      "top1": 0.9874213836477987,
+      "nll": 0.04595421999692917
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_cnn_initialized_int8",
+      "seed": 17,
+      "top1": 0.9842767295597484,
+      "nll": 0.04680905118584633
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_cnn_initialized_qat_int8",
+      "seed": 17,
+      "top1": 0.9874213836477987,
+      "nll": 0.048746105283498764
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_distill_refined_int8",
+      "seed": 17,
+      "top1": 0.9874213836477987,
+      "nll": 0.05026981234550476
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_joint_compact_int8",
+      "seed": 17,
+      "top1": 0.9968553459119497,
+      "nll": 0.020448770374059677
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_joint_graph_int8",
+      "seed": 17,
+      "top1": 0.9968553459119497,
+      "nll": 0.013037774711847305
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_kinematic_int8",
+      "seed": 17,
+      "top1": 0.9779874213836478,
+      "nll": 0.06310506165027618
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_paired_graph_int8",
+      "seed": 17,
+      "top1": 0.9937106918238994,
+      "nll": 0.034754183143377304
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_paired_temporal_int8",
+      "seed": 17,
+      "top1": 0.9842767295597484,
+      "nll": 0.04824322089552879
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_paired_transformer_int8",
+      "seed": 17,
+      "top1": 0.9937106918238994,
+      "nll": 0.034016724675893784
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_pose_attention_1of2_int8",
+      "seed": 17,
+      "top1": 0.9874213836477987,
+      "nll": 0.04636191204190254
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_pose_attention_1of3_int8",
+      "seed": 17,
+      "top1": 0.9874213836477987,
+      "nll": 0.04689686372876167
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_pose_gru_1of2_int8",
+      "seed": 17,
+      "top1": 0.9937106918238994,
+      "nll": 0.02855513244867325
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_pose_gru_1of3_int8",
+      "seed": 17,
+      "top1": 0.9905660377358491,
+      "nll": 0.031430527567863464
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_pose_transformer_1of2_int8",
+      "seed": 17,
+      "top1": 0.9905660377358491,
+      "nll": 0.037876199930906296
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_pose_transformer_1of3_int8",
+      "seed": 17,
+      "top1": 0.9937106918238994,
+      "nll": 0.03830306977033615
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_pose_viewpoint_1of2_int8",
+      "seed": 17,
+      "top1": 0.9874213836477987,
+      "nll": 0.04508628696203232
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_pose_viewpoint_1of3_int8",
+      "seed": 17,
+      "top1": 0.9874213836477987,
+      "nll": 0.04459141194820404
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_tuned_pose_int8",
+      "seed": 17,
+      "top1": 0.9811320754716981,
+      "nll": 0.06427928805351257
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_view_mix_cnn_adapted_graph_recurrent_int8",
+      "seed": 17,
+      "top1": 0.9937106918238994,
+      "nll": 0.013886082917451859
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_view_mix_cnn_graph_extension_int8",
+      "seed": 17,
+      "top1": 0.9937106918238994,
+      "nll": 0.01415809616446495
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_view_mix_incumbent_adapted_graph_recurrent_int8",
+      "seed": 17,
+      "top1": 0.9937106918238994,
+      "nll": 0.018942629918456078
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_view_mix_incumbent_recurrent_graph_int8",
+      "seed": 17,
+      "top1": 0.9937106918238994,
+      "nll": 0.01715274155139923
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_view_mix_incumbent_recurrent_transformer_int8",
+      "seed": 17,
+      "top1": 0.9968553459119497,
+      "nll": 0.023483464494347572
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_view_mix_paired_cnn_adapted_graph_recurrent_int8",
+      "seed": 17,
+      "top1": 0.9937106918238994,
+      "nll": 0.01527387835085392
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_view_mix_paired_cnn_recurrent_transformer_int8",
+      "seed": 17,
+      "top1": 0.9968553459119497,
+      "nll": 0.019523104652762413
+    },
+    {
+      "run": "runs/lsa64/seed-17/tiny_viewpoint_refined_int8",
+      "seed": 17,
+      "top1": 0.9811320754716981,
+      "nll": 0.06024707853794098
+    },
+    {
+      "run": "repeats/lsa64/seed-29/int8",
+      "seed": 29,
+      "top1": 0.9748427672955975,
+      "nll": 0.1276210993528366
+    },
+    {
+      "run": "repeats/lsa64/seed-43/int8",
+      "seed": 43,
+      "top1": 0.9811320754716981,
+      "nll": 0.07047969847917557
+    }
+  ]
+}
